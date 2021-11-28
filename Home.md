@@ -27,4 +27,5 @@ switchを起動してすぐに2匹に近づいてスポーンさせます．
     java -jar target/swshrng.jar global config/config.json
 
 で global seed を求めます．
+ただし `frame` は個体生成フレームではなく local seed 生成フレームです．
 `frame` は switch 起動後 global xoroshiro が初期化されたときを `0` としています．
